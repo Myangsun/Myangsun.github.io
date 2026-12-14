@@ -1,6 +1,6 @@
 ---
-interface Props { title: string; src: string; }
-const { title, src } = Astro.props;
+interface Props { title: string; src: string; frameTitle?: string; help?: string; }
+const { title, src, frameTitle = `${title} interactive experience`, help = 'Explore the interactive project here, or use Full screen for more space.' } = Astro.props;
 ---
 <section class="project-playground" aria-labelledby="playground-title" data-playground>
   <div class="playground-heading">
@@ -12,13 +12,13 @@ const { title, src } = Astro.props;
   </div>
   <iframe
     src={src}
-    title={`${title} interactive audiovisual experience`}
+    title={frameTitle}
     allow="autoplay; fullscreen"
     allowfullscreen
     loading="lazy"
     aria-describedby="playground-help"
   ></iframe>
-  <p id="playground-help" class="playground-help">Scroll to browse the record. Select a groove to play, then enable sound inside the experience. Press Escape to return from a work. Use Exit full screen to return to this page.</p>
+  <p id="playground-help" class="playground-help">{help}</p>
   <p class="playground-help" data-playground-status role="status"></p>
 </section>
 

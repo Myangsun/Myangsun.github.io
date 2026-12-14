@@ -1,5 +1,42 @@
 [
   {
+    "title": "Agent RSI Town",
+    "slug": "agent-rsi-town",
+    "category": "projects",
+    "sourceUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/?stream=drift&branch=drift.c15.b3",
+    "cover": "/assets/agent-rsi-town-cover.jpg",
+    "summary": "An evidence-driven multi-agent research system for robotics, with a spatial interface for exploring experiments and agent collaboration.",
+    "researchQuestion": "How can a team of AI agents conduct robotics research while keeping evaluation independent, experiments reproducible, and human oversight grounded in evidence?",
+    "method": "A Python orchestrator coordinates planner, worker, reviewer, and lead roles through versioned artifacts and an append-only event log. Candidates are evaluated against fixed task contracts using separate development, validation, and audit tiers. Budget checks, approval records, and rollback rules govern experiment execution. The interface connects a spatial team map with a research lab showing hypotheses, handoffs, rollout videos, validation intervals, and notebook citations.",
+    "results": "GPU runs on Factory PegInsert validated the end-to-end research loop, an agent-built residual PPO route, and audit-triggered rollback. A historical within-route comparison reported a 9.9 percentage-point validation gain from a descent-gating change (95% interval: +5.4 to +14.3). Human steering was validated on a toy task; generation-to-generation self-improvement remains a future validation milestone.",
+    "demoUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/?stream=drift&branch=drift.c15.b3",
+    "embedUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/?stream=drift&branch=drift.c15.b3",
+    "embedTitle": "Agent RSI Town interactive research explorer",
+    "embedHelp": "Drag the map to explore the teams and their handoffs. Open Research Lab to inspect trials, rollout videos, and validation evidence. Full screen gives the research interface more room.",
+    "blocks": [
+      {
+        "type": "image",
+        "src": "/assets/agent-rsi-town-cover.jpg",
+        "alt": "Agent RSI Town’s landscape showing planner, workers, reviewer, and lead connected by research handoff routes.",
+        "caption": "Explore: a spatial view of the research team, experiment handoffs, and selected evidence.",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "text",
+        "html": "<h2>From overview to evidence</h2><p>The map makes team activity and handoffs visible at a glance. Research Lab follows an experiment from hypothesis through execution, review, and its recorded outcome, with seed-level comparisons and links back to the findings it used.</p><p>The linked demo opens the Drift Dock moving-socket stream. Its controller-search results are separate from the earlier Factory PegInsert training runs; the lab labels the original simulator recordings separately from Drift Dock comparisons.</p>"
+      },
+      {
+        "type": "image",
+        "src": "/assets/agent-rsi-town-lab.jpg",
+        "alt": "Research Lab showing the Drift Dock stream, experiment-round statistics, and separately labeled Factory insertion rollout recordings.",
+        "caption": "Research Lab: experiment history and evidence, with Factory recordings distinguished from Drift Dock comparisons.",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
     "title": "SIDE 90",
     "slug": "side-90",
     "category": "projects",
@@ -11,6 +48,8 @@
     "results": "A live, playable web prototype that brings discovery and performance into one interface, with optional sound, an automatic-motion toggle, and keyboard controls.",
     "demoUrl": "https://iridescent-study-mvp-7c3a.artfuldandelion1.chatgpt.site/",
     "embedUrl": "https://iridescent-study-mvp-7c3a.artfuldandelion1.chatgpt.site/",
+    "embedTitle": "SIDE 90 interactive audiovisual experience",
+    "embedHelp": "Scroll to browse the record. Select a groove to play, then enable sound inside the experience. Press Escape to return from a work. Use Exit full screen to return to this page.",
     "blocks": [
       {
         "type": "image",

@@ -5,6 +5,7 @@ interface Project { title: string; slug: string; category: string; cover: string
 interface Props { projects: Project[]; }
 const { projects } = Astro.props;
 const topics: Record<string, string> = {
+  'agent-rsi-town': 'Multi-agent / robot learning',
   'side-90': 'Audiovisual / creative coding',
   'urban-fusion': 'Agents / spatial reasoning',
   'multimodal-inferface': 'Multimodal AI',

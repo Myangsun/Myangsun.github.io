@@ -6,7 +6,7 @@ interface Block { type: string; html?: string; src?: string; alt?: string; capti
 interface Project {
   title: string; slug: string; category: string; summary: string; blocks: Block[];
   researchQuestion?: string; contribution?: string; method?: string; results?: string;
-  codeUrl?: string; demoUrl?: string; embedUrl?: string;
+  codeUrl?: string; demoUrl?: string; embedUrl?: string; embedTitle?: string; embedHelp?: string;
 }
 interface Props { project: Project; next?: Project; }
 const { project, next } = Astro.props;
@@ -22,7 +22,7 @@ const structured = [['Research question', project.researchQuestion], ['My contri
         {project.demoUrl && !project.embedUrl && <p><a class="text-link" href={project.demoUrl} target="_blank" rel="noopener noreferrer">Demo</a></p>}
       </div>
     </header>
-    {project.embedUrl && <ProjectPlayground title={project.title} src={project.embedUrl} />}
+    {project.embedUrl && <ProjectPlayground title={project.title} src={project.embedUrl} frameTitle={project.embedTitle} help={project.embedHelp} />}
     {structured.map(([heading, text]) => <section class="detail-text"><h2>{heading}</h2><p>{text}</p></section>)}
     <div class="detail-blocks">
       {project.blocks.map(block => block.type === 'text'
