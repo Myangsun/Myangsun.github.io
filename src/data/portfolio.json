@@ -1,20 +1,21 @@
 [
   {
-    "title": "Iridescent",
-    "slug": "iridescent",
+    "title": "SIDE 90",
+    "slug": "side-90",
     "category": "projects",
     "sourceUrl": "https://iridescent-study-mvp-7c3a.artfuldandelion1.chatgpt.site/",
     "cover": "/assets/iridescent-cover.jpg",
-    "summary": "An interactive audiovisual playground connecting sound, motion, and generative visuals.",
+    "summary": "An experimental audiovisual playground with 90 interactive grooves, inspired by vinyl’s Side A and Side B.",
     "researchQuestion": "How can browsing and playing music become a spatial, visual experience shaped by the listener’s gestures?",
     "method": "A rotating record and an alternative gallery offer two ways to explore genre-based audiovisual works. Within each work, scrolling, brushing, dragging, and keyboard input become performance controls. The Ambient experience pairs a flowing visual landscape with controls for contour, surface finish, motion, volume, tone, and harmony.",
     "results": "A live, playable web prototype that brings discovery and performance into one interface, with optional sound, an automatic-motion toggle, and keyboard controls.",
     "demoUrl": "https://iridescent-study-mvp-7c3a.artfuldandelion1.chatgpt.site/",
+    "embedUrl": "https://iridescent-study-mvp-7c3a.artfuldandelion1.chatgpt.site/",
     "blocks": [
       {
         "type": "image",
         "src": "/assets/iridescent-cover.jpg",
-        "alt": "Iridescent’s rotating record interface beside an Ambient preview and a flowing monochrome visual landscape.",
+        "alt": "SIDE 90’s rotating record interface beside an Ambient preview and a flowing monochrome visual landscape.",
         "caption": "Explore the record: scroll to rotate, preview a work, and enter to play.",
         "width": 1280,
         "height": 720

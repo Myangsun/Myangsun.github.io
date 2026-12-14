@@ -9,6 +9,7 @@ export default defineConfig({
   base,
   trailingSlash: 'always',
   redirects: Object.fromEntries(Object.entries({
+    "/projects/iridescent": "/projects/side-90/",
     "/ai-more/urban-fusion": "/projects/urban-fusion/",
     "/ai-more/multimodal-inferface": "/projects/multimodal-inferface/",
     "/ai-more/404-housing-not-found": "/projects/404-housing-not-found/",
