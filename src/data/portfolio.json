@@ -1,5 +1,35 @@
 [
   {
+    "title": "Iridescent",
+    "slug": "iridescent",
+    "category": "projects",
+    "sourceUrl": "https://iridescent-study-mvp-7c3a.artfuldandelion1.chatgpt.site/",
+    "cover": "/assets/iridescent-cover.png",
+    "summary": "An interactive audiovisual playground connecting sound, motion, and generative visuals.",
+    "researchQuestion": "How can browsing and playing music become a spatial, visual experience shaped by the listener’s gestures?",
+    "method": "A rotating record and an alternative gallery offer two ways to explore genre-based audiovisual works. Within each work, scrolling, brushing, dragging, and keyboard input become performance controls. The Ambient experience pairs a flowing visual landscape with controls for contour, surface finish, motion, volume, tone, and harmony.",
+    "results": "A live, playable web prototype that brings discovery and performance into one interface, with optional sound, an automatic-motion toggle, and keyboard controls.",
+    "demoUrl": "https://iridescent-study-mvp-7c3a.artfuldandelion1.chatgpt.site/",
+    "blocks": [
+      {
+        "type": "image",
+        "src": "/assets/iridescent-cover.png",
+        "alt": "Iridescent’s rotating record interface beside an Ambient preview and a flowing monochrome visual landscape.",
+        "caption": "Explore the record: scroll to rotate, preview a work, and enter to play.",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "type": "image",
+        "src": "/assets/iridescent-ambient.png",
+        "alt": "The Ambient work with an interactive wave landscape and controls for visual form, motion, sound, and harmony.",
+        "caption": "Ambient: a visual instrument shaped through gestures and image and sound controls.",
+        "width": 1280,
+        "height": 720
+      }
+    ]
+  },
+  {
     "title": "Urban Fusion",
     "slug": "urban-fusion",
     "category": "projects",
