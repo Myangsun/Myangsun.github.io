@@ -4,6 +4,8 @@ import ProjectPlayground from './ProjectPlayground.astro';
 import { url } from '../lib/site';
 interface Block { type: string; html?: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; title?: string; href?: string; label?: string; }
 interface Project {
+  cover: string;
+  walkthrough?: { src: string; caption: string };
   title: string; slug: string; category: string; summary: string; blocks: Block[];
   researchQuestion?: string; contribution?: string; method?: string; results?: string;
   codeUrl?: string; demoUrl?: string; embedUrl?: string; embedTitle?: string; embedHelp?: string;
@@ -22,11 +24,37 @@ const structured = [['Research question', project.researchQuestion], ['My contri
         {project.demoUrl && !project.embedUrl && <p><a class="text-link" href={project.demoUrl} target="_blank" rel="noopener noreferrer">Demo</a></p>}
       </div>
     </header>
+    {project.walkthrough && <section class="walkthrough">
+      <div class="media-title">
+        <h2>One-minute walkthrough</h2>
+        {project.embedUrl && <a class="text-link" href="#playground-title">Skip to live demo</a>}
+      </div>
+      <figure class="detail-image">
+        <video controls playsinline preload="metadata" poster={url(project.cover)} width="1440" height="900" aria-label={project.title + ' walkthrough'}>
+          <source src={url(project.walkthrough.src)} type="video/mp4" />
+          <a href={url(project.walkthrough.src)}>Watch the video</a>
+        </video>
+        <figcaption>{project.walkthrough.caption}</figcaption>
+      </figure>
+    </section>}
     {project.embedUrl && <ProjectPlayground title={project.title} src={project.embedUrl} frameTitle={project.embedTitle} help={project.embedHelp} />}
     {structured.map(([heading, text]) => <section class="detail-text"><h2>{heading}</h2><p>{text}</p></section>)}
     <div class="detail-blocks">
       {project.blocks.map(block => block.type === 'text'
         ? <div class="detail-text" set:html={block.html} />
+        : block.type === 'diagram' && block.src
+          ? <section class="diagram">
+              <div class="media-title">
+                <h2>{block.title}</h2>
+                <a class="text-link" href={url(block.src)} target="_blank" rel="noopener">Open full resolution</a>
+              </div>
+              <figure class="detail-image">
+                <a href={url(block.src)} target="_blank" rel="noopener">
+                  <img src={url(block.src)} alt={block.alt} width={block.width} height={block.height} loading="lazy" />
+                </a>
+                <figcaption>{block.caption}</figcaption>
+              </figure>
+            </section>
         : block.type === 'image'
           ? <figure class="detail-image"><img src={url(block.src || '')} alt={block.alt || project.title} width={block.width} height={block.height} loading="lazy" decoding="async" />{block.caption && <figcaption>{block.caption}</figcaption>}</figure>
           : block.type === 'embed'
@@ -40,3 +68,12 @@ const structured = [['Research question', project.researchQuestion], ['My contri
     </nav>
   </article>
 </Layout>
+<style>
+  .walkthrough { margin-bottom: clamp(36px, 5vw, 60px); }
+  .media-title { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: baseline; justify-content: space-between; margin-bottom: 20px; }
+  .media-title a { font-size: .875rem; }
+  video { display: block; width: 100%; height: auto; background: #102f42; }
+  .diagram { margin-top: 36px; }
+  .diagram img { cursor: zoom-in; }
+  :global(#playground-title) { scroll-margin-top: 110px; }
+</style>

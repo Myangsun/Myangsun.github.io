@@ -3,38 +3,31 @@
     "title": "Agent RSI Town",
     "slug": "agent-rsi-town",
     "category": "projects",
-    "sourceUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/?stream=drift&branch=drift.c15.b3",
-    "cover": "/assets/agent-rsi-town-cover.jpg",
-    "summary": "An evidence-driven multi-agent research system for robotics, with a spatial interface for exploring experiments and agent collaboration.",
+    "sourceUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/",
+    "cover": "/assets/rsi-world.jpg",
+    "summary": "Follow a team of AI agents as they propose, test and review ways to improve robotic peg insertion.",
     "researchQuestion": "How can a team of AI agents conduct robotics research while keeping evaluation independent, experiments reproducible, and human oversight grounded in evidence?",
-    "method": "A Python orchestrator coordinates planner, worker, reviewer, and lead roles through versioned artifacts and an append-only event log. Candidates are evaluated against fixed task contracts using separate development, validation, and audit tiers. Budget checks, approval records, and rollback rules govern experiment execution. The interface connects a spatial team map with a research lab showing hypotheses, handoffs, rollout videos, validation intervals, and notebook citations.",
-    "results": "GPU runs on Factory PegInsert validated the end-to-end research loop, an agent-built residual PPO route, and audit-triggered rollback. A historical within-route comparison reported a 9.9 percentage-point validation gain from a descent-gating change (95% interval: +5.4 to +14.3). Human steering was validated on a toy task; generation-to-generation self-improvement remains a future validation milestone.",
-    "demoUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/?stream=drift&branch=drift.c15.b3",
-    "embedUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/?stream=drift&branch=drift.c15.b3",
+    "method": "A lead maintains the research plan, a planner proposes hypotheses, and workers test candidates in simulation. An engineer can change the controller code. A reviewer checks each claim against its evidence. The orchestrator tracks budgets and records decisions in an event log. A fixed evaluator scores policies on held-out cases.",
+    "results": "In Factory PegInsert, changing when the robot began its descent improved validation success by 9.9 percentage points over the previous residual PPO controller (95% interval of +5.4 to +14.3 points). This experiment measured controller performance. Evaluating whether the agent team itself improves across generations is a separate, planned study.",
+    "demoUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/",
+    "embedUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/",
     "embedTitle": "Agent RSI Town interactive research explorer",
-    "embedHelp": "Drag the map to explore the teams and their handoffs. Open Research Lab to inspect trials, rollout videos, and validation evidence. Full screen gives the research interface more room.",
+    "embedHelp": "Choose a project on the World map. In Explore, follow an experiment across teams. Open Research Lab to compare trials and inspect the evidence behind a decision.",
     "blocks": [
       {
-        "type": "image",
-        "src": "/assets/agent-rsi-town-cover.jpg",
-        "alt": "Agent RSI Town’s landscape showing planner, workers, reviewer, and lead connected by research handoff routes.",
-        "caption": "Explore: a spatial view of the research team, experiment handoffs, and selected evidence.",
-        "width": 1280,
-        "height": 720
-      },
-      {
-        "type": "text",
-        "html": "<h2>From overview to evidence</h2><p>The map makes team activity and handoffs visible at a glance. Research Lab follows an experiment from hypothesis through execution, review, and its recorded outcome, with seed-level comparisons and links back to the findings it used.</p><p>The linked demo opens the Drift Dock moving-socket stream. Its controller-search results are separate from the earlier Factory PegInsert training runs; the lab labels the original simulator recordings separately from Drift Dock comparisons.</p>"
-      },
-      {
-        "type": "image",
-        "src": "/assets/agent-rsi-town-lab.jpg",
-        "alt": "Research Lab showing the Drift Dock stream, experiment-round statistics, and separately labeled Factory insertion rollout recordings.",
-        "caption": "Research Lab: experiment history and evidence, with Factory recordings distinguished from Drift Dock comparisons.",
-        "width": 1280,
-        "height": 720
+        "type": "diagram",
+        "title": "Agent system architecture",
+        "src": "/assets/RSI-Agent-Architecture.png",
+        "width": 2400,
+        "height": 1587,
+        "alt": "Five agent roles connect through an orchestrator to model, compute, evaluation and storage services. The dashed section shows planned changes to the agent team.",
+        "caption": "Solid lines show the current system. Dashed lines show planned extensions for testing changes to the team under equal resource limits, with human approval for each promotion."
       }
-    ]
+    ],
+    "walkthrough": {
+      "src": "/assets/RSI-One-Minute.mp4",
+      "caption": "In one minute, follow a question about braking and overshoot from the World map through three rounds of experiments to a side-by-side replay in Research Lab."
+    }
   },
   {
     "title": "SIDE 90",
