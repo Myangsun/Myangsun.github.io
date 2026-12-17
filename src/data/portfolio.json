@@ -4,7 +4,7 @@
     "slug": "agent-rsi-town",
     "category": "projects",
     "sourceUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/",
-    "cover": "/assets/RSI-Agent-Architecture.png",
+    "cover": "/assets/rsi-world-map.webp",
     "summary": "Can braking reduce overshoot? Follow a team of AI agents through three rounds of experiments and compare the replays in Research Lab.",
     "researchQuestion": "How can a team of AI agents conduct robotics research while keeping evaluation independent, experiments reproducible, and human oversight grounded in evidence?",
     "method": "A lead maintains the research plan, a planner proposes hypotheses, and workers test candidates in simulation. An engineer can change the controller code. A reviewer checks each claim against its evidence. The orchestrator tracks budgets and records decisions in an event log. A fixed evaluator scores policies on held-out cases.",
