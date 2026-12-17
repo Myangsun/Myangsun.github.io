@@ -5,7 +5,7 @@ import { url } from '../lib/site';
 interface Block { type: string; html?: string; src?: string; alt?: string; caption?: string; width?: number; height?: number; title?: string; href?: string; label?: string; }
 interface Project {
   cover: string;
-  walkthrough?: { src: string; caption: string };
+  walkthrough?: { src: string; poster?: string; caption: string };
   title: string; slug: string; category: string; summary: string; blocks: Block[];
   researchQuestion?: string; contribution?: string; method?: string; results?: string;
   codeUrl?: string; demoUrl?: string; embedUrl?: string; embedTitle?: string; embedHelp?: string;
@@ -37,7 +37,7 @@ const structured = [['Research question', project.researchQuestion], ['My contri
           <a class="text-link" href={url(project.walkthrough.src)} target="_blank" rel="noopener">Open video ↗</a>
         </div>
         <figure class="detail-image">
-          <video controls playsinline preload="metadata" poster={url(project.cover)} width="1440" height="900" aria-label={project.title + ' walkthrough'}>
+          <video controls playsinline preload="metadata" poster={url(project.walkthrough.poster ?? project.cover)} width="1440" height="900" aria-label={project.title + ' walkthrough'}>
             <source src={url(project.walkthrough.src)} type="video/mp4" />
             <a href={url(project.walkthrough.src)}>Watch the video</a>
           </video>
