@@ -4,11 +4,10 @@
     "slug": "agent-rsi-town",
     "category": "projects",
     "sourceUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/",
-    "cover": "/assets/rsi-world.jpg",
-    "summary": "Follow a team of AI agents as they propose, test and review ways to improve robotic peg insertion.",
+    "cover": "/assets/rsi-braking.jpg",
+    "summary": "Can braking reduce overshoot? Follow a team of AI agents through three rounds of experiments and compare the replays in Research Lab.",
     "researchQuestion": "How can a team of AI agents conduct robotics research while keeping evaluation independent, experiments reproducible, and human oversight grounded in evidence?",
     "method": "A lead maintains the research plan, a planner proposes hypotheses, and workers test candidates in simulation. An engineer can change the controller code. A reviewer checks each claim against its evidence. The orchestrator tracks budgets and records decisions in an event log. A fixed evaluator scores policies on held-out cases.",
-    "results": "In Factory PegInsert, changing when the robot began its descent improved validation success by 9.9 percentage points over the previous residual PPO controller (95% interval of +5.4 to +14.3 points). This experiment measured controller performance. Evaluating whether the agent team itself improves across generations is a separate, planned study.",
     "demoUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/",
     "embedUrl": "https://rsi-insertion-lab.luma-ai-6308.chatgpt.site/",
     "embedTitle": "Agent RSI Town interactive research explorer",
@@ -26,7 +25,7 @@
     ],
     "walkthrough": {
       "src": "/assets/RSI-One-Minute.mp4",
-      "caption": "In one minute, follow a question about braking and overshoot from the World map through three rounds of experiments to a side-by-side replay in Research Lab."
+      "caption": "Start on the World map, follow the team’s decisions in Explore, then watch two trials side by side in Research Lab."
     }
   },
   {
